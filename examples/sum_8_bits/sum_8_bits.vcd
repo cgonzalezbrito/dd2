@@ -1,0 +1,43 @@
+$date
+  2026-12-21 15:20:46 UTC
+$end
+$version
+  xezim 0.11.7
+$end
+$timescale
+  10ps
+$end
+$scope module test_sum_8_bits $end
+$var reg 8 ! A [7:0] $end
+$var reg 8 " B [7:0] $end
+$var wire 1 # C_out $end
+$var wire 8 $ S [7:0] $end
+$scope module dut $end
+$var wire 8 ! A [7:0] $end
+$var wire 8 " B [7:0] $end
+$var reg 1 # C_out $end
+$var reg 8 $ S [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+b0 "
+0#
+b0 $
+$end
+#100000
+b11011 !
+b1100 "
+b100111 $
+#200000
+b1100111 !
+b1001 "
+b1110000 $
+#300000
+b10101101 !
+b11001000 "
+1#
+b1110101 $
+#400000
